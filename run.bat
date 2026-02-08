@@ -1,0 +1,3 @@
+@echo off
+echo Launching Teacher App...
+start index.html
